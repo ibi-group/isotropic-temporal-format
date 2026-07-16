@@ -1,0 +1,54 @@
+{
+    "author": "Steven Olmsted <steven.olmsted@ibigroup.com>",
+    "bugs": "https://github.com/ibi-group/isotropic-temporal-format/issues",
+    "dependencies": {
+        "isotropic-error": "~0.13.1",
+        "isotropic-for-in": "~0.13.1",
+        "isotropic-lexer": "~0.0.0",
+        "isotropic-make": "~0.13.1",
+        "isotropic-mixin": "~0.13.1",
+        "isotropic-property-chainer": "~0.14.0"
+    },
+    "description": "Format and parse Temporal values with template patterns",
+    "devDependencies": {
+        "isotropic-dev-dependencies": "~0.3.1"
+    },
+    "engines": {
+        "node": "^26.5.0",
+        "npm": "^11.17.0"
+    },
+    "files": [
+        "lib"
+    ],
+    "homepage": "https://github.com/ibi-group/isotropic-temporal-format",
+    "keywords": [
+        "date-format",
+        "date-parse",
+        "datetime",
+        "duration",
+        "format",
+        "instant",
+        "isotropic",
+        "plain-date-time",
+        "strftime",
+        "temporal",
+        "timestamp",
+        "time-zone",
+        "to_char",
+        "zoned-date-time"
+    ],
+    "license": "BSD-3-Clause",
+    "main": "lib/temporal-format.js",
+    "name": "isotropic-temporal-format",
+    "repository": "github:ibi-group/isotropic-temporal-format",
+    "scripts": {
+        "lint": "eslint eslint.config.js lib test",
+        "posttest": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json check-coverage",
+        "prepare": "node ./node_modules/isotropic-dev-dependencies/lib/install-git-hooks.js",
+        "prepublishOnly": "npm test",
+        "pretest": "npm run lint",
+        "test": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json node --test"
+    },
+    "type": "module",
+    "version": "0.0.0"
+}
